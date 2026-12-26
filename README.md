@@ -26,6 +26,8 @@ npm start
 
 ## Deploy (one-click)
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/shdwkillz/banana-bitpay-server)
+
 - **Render** (free tier available): Import this repo into Render — `render.yaml` configures the service automatically. Add `BITPAY_API_TOKEN` and `PUBLIC_BASE_URL` in the Render dashboard.
 - **Fly.io**: `fly launch` (uses `fly.toml`), then `fly secrets set BITPAY_API_TOKEN=... PUBLIC_BASE_URL=...`.
 - **Docker**: `docker build -t banana-bitpay-server . && docker run -p 3000:3000 --env-file .env banana-bitpay-server`.
