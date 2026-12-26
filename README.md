@@ -2,6 +2,10 @@
 
 Standalone Node/Express backend for [BananaBit](https://github.com/shdwkillz/banana-bitpay-site).
 
+- 🧩 Full-stack app + plans: https://github.com/shdwkillz/banana-bitpay-site
+- 📚 Docs: [API](https://github.com/shdwkillz/banana-bitpay-site/blob/main/docs/API.md) · [Architecture](https://github.com/shdwkillz/banana-bitpay-site/blob/main/docs/ARCHITECTURE.md) · [Security](https://github.com/shdwkillz/banana-bitpay-site/blob/main/docs/SECURITY.md) · [Commercial & Plans](https://github.com/shdwkillz/banana-bitpay-site/blob/main/docs/COMMERCIAL.md)
+- 🙋 Request managed access / Pro / Enterprise: https://github.com/shdwkillz/banana-bitpay-site/issues/new?template=access_request.yml
+
 - Serves the static frontend when placed inside the full-stack repo (`../index.html`) or when `public/index.html` exists.
 - Otherwise runs API-only with health/config/BitPay invoice endpoints.
 
